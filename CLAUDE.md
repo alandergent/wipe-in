@@ -6,9 +6,9 @@ Landing page for **WIPE IN**, a surf life experience for entrepreneurs and busin
 
 The `#praktisch` section shows one edition tab:
 - The Zeeland weekend (14-17 May 2027) moved to Wipeouts (wipeouts.be / Luma); it is no longer on this site.
-- **Founders edition** (single tab): Southern Morocco, Wed 29 Sep to Sun 3 Oct 2027, communicated as 4 nights and 2.5 working days, never as a number of days (decision 2026-12-13), max. 8 participants, shared flight Brussels to Agadir (flights not included), early bird €4.500–€4.900 until 31 March 2027, regular €5.000–€5.400.
+- **Founders edition** (single tab): Morocco, Wed 29 Sep to Sun 3 Oct 2027, communicated as 4 nights and 2.5 working days, never as a number of days (decision 2026-12-13), max. 8 participants, shared flight from Brussels (flights not included), early bird €4.500–€4.900 until 31 March 2027, regular €5.000–€5.400.
 
-Accommodation is deliberately kept generic on the page; the actual venues are NOT named on the public site or in this public repo. The `Event` JSON-LD points to the Founders edition (2027-09-29 to 2027-10-03, from €4500); update it when the priced edition changes. Programme details (day structure, rituals) are not on the page yet: pending feedback from the TRD course.
+The location is open since 2026-12-16 (decision Alan): name no region, town or airport on the page until it is fixed. Accommodation is deliberately kept generic on the page; the actual venues are NOT named on the public site or in this public repo. The `Event` JSON-LD points to the Founders edition (2027-09-29 to 2027-10-03, from €4500); update it when the priced edition changes. Programme details (day structure, rituals) are not on the page yet: pending feedback from the TRD course.
 
 ## Repository
 
